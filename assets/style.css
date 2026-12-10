@@ -516,7 +516,7 @@ html[dir="ltr"] .dl-badge {
 }
 
 .dl-group-title {
-  margin: 34px 0 4px;
+  margin: 34px 0 18px;
   font-size: 17px;
   font-weight: 800;
   color: var(--accent-blue);
@@ -749,6 +749,11 @@ html[dir="ltr"] .nav {
 @media (max-width: 620px) {
   .nav {
     display: none;
+  }
+
+  /* keep the language switch across from the logo on small screens */
+  .lang-btn {
+    margin-inline-start: auto;
   }
 
   .hero {
