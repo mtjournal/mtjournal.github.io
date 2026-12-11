@@ -243,9 +243,9 @@
         <script>
             (function () {
                 var VERSION = "1.1.0";
-                /* unified app (MT Journal) lives in the mtjournal/mtjournal repo —
-                   both MT4 and MT5 sections now lead to the unified installers */
-                var base = "https://github.com/mtjournal/mtjournal/releases/download/v" + VERSION + "/";
+                /* unified app (MT Journal) source lives in the mtjournal/mtjournal repo;
+                   release assets are published on THIS repo (mtjournal.github.io) */
+                var base = "https://github.com/mtjournal/mtjournal.github.io/releases/download/v" + VERSION + "/";
 
                 /* single source of truth: version chip + footer version come from VERSION */
                 var verChip = document.getElementById("ver-chip");
@@ -254,9 +254,9 @@
                 if (footerVer) footerVer.textContent = "v" + VERSION;
 
                 var files = {
-                    "dl-x64": "MT%20Journal-Setup-x64-" + VERSION + ".exe",
-                    "dl-arm64": "MT%20Journal-Setup-arm64-" + VERSION + ".exe",
-                    "dl-combined": "MT%20Journal-Setup-" + VERSION + ".exe",
+                    "dl-x64": "MT.Journal-Setup-x64-" + VERSION + ".exe",
+                    "dl-arm64": "MT.Journal-Setup-arm64-" + VERSION + ".exe",
+                    "dl-combined": "MT.Journal-Setup-" + VERSION + ".exe",
                 };
                 /* Installers are served straight from the GitHub Releases assets. */
                 Object.keys(files).forEach(function (id) {
