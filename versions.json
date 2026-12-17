@@ -1,11 +1,16 @@
 {
   "latest": {
-    "version": "1.3.0",
-    "releaseDate": "2026-12-17",
-    "url": "https://github.com/mtjournal/mtjournal.github.io/releases/tag/v1.3.0",
+    "version": "1.4.0",
+    "releaseDate": "2026-12-18",
+    "url": "https://github.com/mtjournal/mtjournal.github.io/releases/tag/v1.4.0",
     "mandatory": false
   },
   "versions": [
+    {
+      "version": "1.4.0",
+      "releaseDate": "2026-12-18",
+      "url": "https://github.com/mtjournal/mtjournal.github.io/releases/tag/v1.4.0"
+    },
     {
       "version": "1.3.0",
       "releaseDate": "2026-12-17",
