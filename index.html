@@ -88,7 +88,7 @@
                     <div class="card">
                         <div class="card-icon">⚡</div>
                         <h3 data-fa="یک برنامه، هر دو متاتریدر" data-en="One app, both terminals">یک برنامه، هر دو متاتریدر</h3>
-                        <p data-fa="در متاتریدر ۴ اکسپرت هر معامله بسته‌شده را ثبت می‌کند؛ در متاتریدر ۵ اکسپرت لازم نیست — برنامه مستقیماً با پکیج رسمی پایتون به ترمینال وصل می‌شود. دیتابیس هر پلتفرم جدا و مستقل نگه‌داری می‌شود." data-en="In MetaTrader 4 the EA records every closed trade; in MetaTrader 5 no EA is needed — the app connects directly via the official Python package. Each platform keeps its own separate database.">در متاتریدر ۴ اکسپرت هر معامله بسته‌شده را ثبت می‌کند؛ در متاتریدر ۵ اکسپرت لازم نیست — برنامه مستقیماً با پکیج رسمی پایتون به ترمینال وصل می‌شود. دیتابیس هر پلتفرم جدا و مستقل نگه‌داری می‌شود.</p>
+                        <p data-fa="در متاتریدر ۴ اکسپرت هر معامله بسته‌شده را ثبت می‌کند؛ در متاتریدر ۵ هم روش اتصال خودکار بدون اکسپرت داری و هم روش اکسپرت — انتخاب با خودت است. دیتابیس هر پلتفرم جدا و مستقل نگه‌داری می‌شود." data-en="In MetaTrader 4 the EA records every closed trade; in MetaTrader 5 you can choose either the automatic direct connection or the EA method. Each platform keeps its own separate database.">در متاتریدر ۴ اکسپرت هر معامله بسته‌شده را ثبت می‌کند؛ در متاتریدر ۵ هم روش اتصال خودکار بدون اکسپرت داری و هم روش اکسپرت — انتخاب با خودت است. دیتابیس هر پلتفرم جدا و مستقل نگه‌داری می‌شود.</p>
                     </div>
                     <div class="card">
                         <div class="card-icon">📊</div>
@@ -212,7 +212,7 @@
                     </div>
                 </div>
 
-                <p class="dl-hint" data-fa="بعد از نصب، مسیر ترمینال متاتریدر را در برنامه وارد کن — متاتریدر ۴: اکسپرت سینک را نصب کن؛ متاتریدر ۵: هیچ اکسپرتی لازم نیست، فقط ترمینال باز و لاگین باشد. داده‌های هر پلتفرم در دیتابیس جدا نگه‌داری می‌شود." data-en="After installing, enter your terminal path in the app — MetaTrader 4: install the sync EA; MetaTrader 5: no EA needed, just keep the terminal open and logged in. Each platform's data is kept in its own separate database.">بعد از نصب، مسیر ترمینال متاتریدر را در برنامه وارد کن — متاتریدر ۴: اکسپرت سینک را نصب کن؛ متاتریدر ۵: هیچ اکسپرتی لازم نیست، فقط ترمینال باز و لاگین باشد. داده‌های هر پلتفرم در دیتابیس جدا نگه‌داری می‌شود.</p>
+                <p class="dl-hint" data-fa="بعد از نصب، مسیر ترمینال متاتریدر را در برنامه وارد کن — متاتریدر ۴: اکسپرت سینک را نصب کن؛ متاتریدر ۵: پیشفرض اتصال خودکار است (فقط ترمینال باز و لاگین باشد) و هر وقت بخواهی می‌توانی روش اکسپرت را انتخاب کنی. داده‌های هر پلتفرم در دیتابیس جدا نگه‌داری می‌شود." data-en="After installing, enter your terminal path in the app — MetaTrader 4: install the sync EA; MetaTrader 5: automatic connection is the default (just keep the terminal open and logged in) and you can switch to the EA method anytime. Each platform's data is kept in its own separate database.">بعد از نصب، مسیر ترمینال متاتریدر را در برنامه وارد کن — متاتریدر ۴: اکسپرت سینک را نصب کن؛ متاتریدر ۵: پیشفرض اتصال خودکار است (فقط ترمینال باز و لاگین باشد) و هر وقت بخواهی می‌توانی روش اکسپرت را انتخاب کنی. داده‌های هر پلتفرم در دیتابیس جدا نگه‌داری می‌شود.</p>
             </div>
         </section>
 
@@ -296,9 +296,15 @@
         <script>
             (function () {
                 var SHOTS = [
-                    { file: "home.png", fa: "صفحه اصلی و جدول معاملات", en: "Home & trades table" },
-                    { file: "statistics.png", fa: "آمار و نمودارها", en: "Statistics & charts" },
-                    { file: "settings.png", fa: "تنظیمات برنامه", en: "App settings" },
+                    { file: "home.png", fa: "خانه", en: "Home" },
+                    { file: "timewindows.png", fa: "تایم‌ویندوها", en: "Time windows" },
+                    { file: "trades.png", fa: "معاملات", en: "Trades" },
+                    { file: "statistics.png", fa: "آمار", en: "Statistics" },
+                    { file: "calendar.png", fa: "تقویم", en: "Calendar" },
+                    { file: "prop.png", fa: "پراپ", en: "Prop" },
+                    { file: "assistant.png", fa: "دستیار هوشمند", en: "AI Assistant" },
+                    { file: "aiconfig.png", fa: "تنظیمات هوش مصنوعی", en: "AI Settings" },
+                    { file: "settings.png", fa: "تنظیمات", en: "Settings" },
                 ];
                 var modal = document.getElementById("shots-modal");
                 var img = document.getElementById("shots-img");
